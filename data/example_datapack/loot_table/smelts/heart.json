@@ -1,0 +1,53 @@
+{
+	"pools": [
+		{
+		"bonus_rolls": 0.0,
+		"entries": [
+			{
+				"type": "minecraft:item",
+				"name": "minecraft:music_disc_11",
+				"modifier": [
+					{
+						"type": "set_components",
+						"components": {
+							"!jukebox_playable": {},
+							"rarity": "common",
+							"max_stack_size": 64,
+							"item_model": "arbiterlib:heart",
+							"item_name": {
+								"translate": "item.example_datapack.heart"
+							},
+							"custom_data": {
+								"arbiterlib": {
+									"namespace": "example_datapack",
+									"id": "heart",
+									"fuel": {
+										"item_control_mode": "reduce",
+										"max_reachable": 1200,
+										"heat": 2,
+										"time": 200,
+										"lossless_time": 100
+									}
+								}
+							},
+							"lore": [
+							{
+								"translate": "item.example_datapack.heart.description",
+								"color": "gray",
+								"italic": false
+							},
+							{
+								"translate": "id.example_datapack.short",
+								"color": "blue",
+								"italic": false
+							}
+							]
+						}
+					}
+				]
+			}
+		],
+		"rolls": 1
+		}
+	]
+}

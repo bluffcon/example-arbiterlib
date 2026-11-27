@@ -3,10 +3,10 @@
   "name": "Example Datapack",
   "description": "Description",
   "license": "License name",
-  "authors": ["author", "ArbiterLib"],
+  "authors": ["authorname", "ArbiterLib"],
   "homepage": "https://modrinth.com/datapack/YOURPROJECTNAME",
-  "sources": "https://github.com/NAME/REPONAME",
-  "issues": "https://github.com/NAME/REPONAME/issues",
+  "sources": "https://github.com/authorname/REPONAME",
+  "issues": "https://github.com/authorname/REPONAME/issues",
   "icon": "pack.png",
 
   "main_mod": false,
@@ -14,13 +14,12 @@
   "library": {
     "id": "arbiterlib",
     "modrinth_project_id": "aHzaVmyo",
-    "min_version": 20
+    "min_version": 32
   },
 
   "modrinth": {
     "project_id": "REPLACE_THIS",
     "game_versions": ["26.3"],
-    "channel": "release",
     "environment": "server_only_client_optional"
   },
 
