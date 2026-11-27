@@ -10,7 +10,7 @@ You need to:
 5. Replace `license.txt` with your license. Keep `arbiterlib-license.txt` if possible! :D
 
 Tips:
-1. [Follow ArbiterLib Conventions](https://github.com/bluffcon/arbiterlib/blob/main/conventions.md)
+1. [Follow ArbiterLib Conventions](https://github.com/bluffcon/arbiterlib/blob/main/conventions.md) (repo includes a copy)
 2. Using `[×VER×]` anywhere will replace that string with the coax version (eg. r4)
 3. When pushing a commit, make one with a `!r1` prefix to release your first version. Any text after `!b4` will be the version name
 4. Use the existing items, `block_a` and `heart` as examples. See the ticking functions and the recipe directory
